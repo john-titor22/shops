@@ -1,0 +1,129 @@
+{
+  "slug": "zerbiya",
+  "name": "ZERBIYA",
+  "lang": "fr",
+  "design": "zerbiya",
+  "logoStar": true,
+  "nameAr": "زربية",
+  "demo": true,
+  "notice": "Aperçu de la boutique : les précommandes ouvrent très bientôt.",
+  "tagline": "Des tapis de bureau gaming dessinés au Maroc",
+  "topbar": "Paiement à la livraison · Livraison gratuite partout au Maroc",
+  "domains": [],
+  "whatsapp": "",
+  "theme": { "primary": "#F5B83D", "accent": "#F5B83D", "bg": "#0B0C10", "ink": "#ECE8DD", "chrome": "#0B0C10" },
+  "delivery": { "fee": 0, "days": "48 à 72 h après expédition" },
+  "pixels": { "meta": "", "tiktok": "" },
+  "legal": { "company": "", "ice": "", "email": "" },
+  "products": [
+    {
+      "slug": "zellige-neon",
+      "title": "Zellige Neon",
+      "subtitle": "L’étoile du zellige, redessinée en néon pour ton setup",
+      "images": ["zellige-neon-desk.jpg", "zellige-neon-90x40.jpg", "zellige-neon-80x30.jpg"],
+      "options": {
+        "name": "Taille",
+        "values": [
+          { "label": "XL · 90 × 40 cm", "price": 249, "badge": "Clavier + souris" },
+          { "label": "L · 80 × 30 cm", "price": 199 }
+        ]
+      },
+      "preorder": "Précommande · expédition sous 10 à 14 jours",
+      "bullets": [
+        "Motif zellige à 8 branches en dégradé néon cyan → violet → ambre",
+        "Surface tissu imprimée en sublimation : les couleurs ne s’écaillent pas",
+        "Base caoutchouc antidérapante, bords cousus",
+        "Couvre le clavier et la souris : un bureau propre, une glisse régulière"
+      ],
+      "sections": [
+        { "title": "Un motif d’ici", "text": "Le zellige, c’est des siècles de géométrie marocaine. On l’a gardé tel quel et on l’a allumé comme un setup RGB.", "image": "zellige-neon-90x40.jpg" }
+      ],
+      "faq": [
+        { "q": "C’est quoi une précommande ?", "a": "Tu commandes maintenant, on imprime ta pièce, et tu paies seulement à la livraison. Rien à payer avant." },
+        { "q": "Quelle taille choisir ?", "a": "XL (90 × 40) si tu veux le clavier et la souris dessus. L (80 × 30) pour un bureau plus petit ou un clavier compact." },
+        { "q": "Ça se lave ?", "a": "Oui : eau tiède, savon doux, à la main, et séchage à plat." }
+      ]
+    },
+    {
+      "slug": "medina-night-pixel",
+      "title": "Medina Night",
+      "subtitle": "La médina la nuit, en pixel art",
+      "images": ["medina-night-pixel-desk.jpg", "medina-night-pixel-90x40.jpg", "medina-night-pixel-80x30.jpg"],
+      "options": {
+        "name": "Taille",
+        "values": [
+          { "label": "XL · 90 × 40 cm", "price": 249, "badge": "Clavier + souris" },
+          { "label": "L · 80 × 30 cm", "price": 199 }
+        ]
+      },
+      "preorder": "Précommande · expédition sous 10 à 14 jours",
+      "bullets": [
+        "Pixel art original : minaret, bab, coupoles vertes, palmiers et croissant de lune",
+        "Surface tissu imprimée en sublimation, couleurs nettes",
+        "Base caoutchouc antidérapante, bords cousus",
+        "Zone souris dégagée, sans détail sous la main"
+      ],
+      "sections": [
+        { "title": "Niveau 1 : la médina", "text": "Un décor de jeu rétro, mais c’est chez nous. Les lumières des ruelles, le minaret au milieu, la lune au-dessus du clavier.", "image": "medina-night-pixel-90x40.jpg" }
+      ],
+      "faq": [
+        { "q": "C’est quoi une précommande ?", "a": "Tu commandes maintenant, on imprime ta pièce, et tu paies seulement à la livraison. Rien à payer avant." },
+        { "q": "Quelle taille choisir ?", "a": "XL (90 × 40) si tu veux le clavier et la souris dessus. L (80 × 30) pour un bureau plus petit ou un clavier compact." }
+      ]
+    },
+    {
+      "slug": "atlas-topo",
+      "title": "Atlas Topo",
+      "subtitle": "Les courbes de niveau de l’Atlas, version bureau",
+      "images": ["atlas-topo-desk.jpg", "atlas-topo-90x40.jpg", "atlas-topo-80x30.jpg"],
+      "options": {
+        "name": "Taille",
+        "values": [
+          { "label": "XL · 90 × 40 cm", "price": 249, "badge": "Clavier + souris" },
+          { "label": "L · 80 × 30 cm", "price": 199 }
+        ]
+      },
+      "preorder": "Précommande · expédition sous 10 à 14 jours",
+      "bullets": [
+        "Lignes topographiques couleur sable sur vert profond : calme, lisible, sobre",
+        "Surface tissu imprimée en sublimation",
+        "Base caoutchouc antidérapante, bords cousus",
+        "Pour un setup minimal ou un bureau de travail"
+      ],
+      "sections": [
+        { "title": "Sobre, pas fade", "text": "Pour ceux qui veulent un bureau propre. Les courbes donnent du relief sans fatiguer l’œil pendant les longues sessions.", "image": "atlas-topo-90x40.jpg" }
+      ],
+      "faq": [
+        { "q": "C’est une vraie carte ?", "a": "Non, c’est un relief dessiné à partir de l’esprit de l’Atlas, pas un tracé exact." },
+        { "q": "C’est quoi une précommande ?", "a": "Tu commandes maintenant, on imprime ta pièce, et tu paies seulement à la livraison. Rien à payer avant." }
+      ]
+    },
+    {
+      "slug": "clean-grid",
+      "title": "Clean Grid",
+      "subtitle": "Le tapis pro : grille fine, zones clavier et visée",
+      "images": ["clean-grid-desk.jpg", "clean-grid-90x40.jpg", "clean-grid-80x30.jpg"],
+      "options": {
+        "name": "Taille",
+        "values": [
+          { "label": "XL · 90 × 40 cm", "price": 249, "badge": "Clavier + souris" },
+          { "label": "L · 80 × 30 cm", "price": 199 }
+        ]
+      },
+      "preorder": "Précommande · expédition sous 10 à 14 jours",
+      "bullets": [
+        "Graphite avec grille fine, règle et repères KEYS / AIM",
+        "Surface tissu imprimée en sublimation",
+        "Base caoutchouc antidérapante, bords cousus",
+        "Pensé pour les FPS : repère de visée dans la zone souris"
+      ],
+      "sections": [
+        { "title": "Fait pour jouer", "text": "Rien qui distrait. La grille aide à replacer la souris au même endroit, round après round.", "image": "clean-grid-90x40.jpg" }
+      ],
+      "faq": [
+        { "q": "C’est quoi une précommande ?", "a": "Tu commandes maintenant, on imprime ta pièce, et tu paies seulement à la livraison. Rien à payer avant." },
+        { "q": "Quelle taille choisir ?", "a": "XL (90 × 40) si tu veux le clavier et la souris dessus. L (80 × 30) pour un bureau plus petit ou un clavier compact." }
+      ]
+    }
+  ]
+}

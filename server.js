@@ -87,13 +87,13 @@ async function placeOrder(req, res, s, base) {
   for (let i = 0; i < 5; i++) {
     ref = makeRef();
     try {
-      insertOrder.run(ref, s.slug, p.slug, p.title, offer.qty, total, name, phone, city, address, dup, source, ts, ts);
+      insertOrder.run(ref, s.slug, p.slug, offer.variant ? `${p.title} — ${offer.variant}` : p.title, offer.qty, total, name, phone, city, address, dup, source, ts, ts);
       break;
     } catch (e) {
       if (!/UNIQUE/.test(e.message) || i === 4) throw e;
     }
   }
-  notify(s, { ref, product_title: p.title, qty: offer.qty, total, name, phone, city, dup });
+  notify(s, { ref, product_title: offer.variant ? `${p.title} — ${offer.variant}` : p.title, qty: offer.qty, total, name, phone, city, dup });
   return redirect(res, `${base}/merci/${ref}`);
 }
 

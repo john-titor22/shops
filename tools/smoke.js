@@ -87,6 +87,14 @@ try {
   check('admin not frameable', r.headers.get('x-frame-options') === 'DENY');
   r = await post('/darna/order', { product: 'hachoir-sans-fil', offer: '99', name: 'Ali', phone: '0722222222', city: 'Rabat', address: 'Rue 3' });
   check('tampered offer index -> form error, not crash', r.status === 422);
+  r = await post('/zerbiya/order', { product: 'zellige-neon', offer: '1', name: 'Gamer Test', phone: '0633333333', city: 'Rabat', address: 'Agdal' });
+  check('size option order accepted', r.status === 303);
+  t = await (await get(r.headers.get('location'))).text();
+  check('size option price on merci (199)', /199/.test(t) && /L · 80 × 30 cm/.test(t));
+  t = await (await get('/admin?q=0633333333', { headers: { Authorization: AUTH } })).text();
+  check('admin shows chosen size', /Zellige Neon — L · 80 × 30 cm/.test(t));
+  t = await (await get('/zerbiya/p/zellige-neon')).text();
+  check('preorder line shown', /Précommande · expédition sous 10 à 14 jours/.test(t));
   r = await get('/darna/img/..%2F..%2Fserver.js');
   check('no path traversal', r.status === 404);
 } finally {

@@ -1,0 +1,218 @@
+/* Zerbiya: a night desk lit by the mats. Near-black surfaces, product images as the light source,
+   condensed caps for display, mono for specs, one amber accent. The 8-point zellige star is a mark,
+   used on the logo, bullet points and a faint hero lattice only. Layered on shop.css. */
+.design-zerbiya{
+  --z-bg:#0B0C10;
+  --z-deep:#07080B;
+  --z-panel:#13151A;
+  --z-panel2:#1A1D24;
+  --z-line:#262A32;
+  --z-line2:#343944;
+  --z-ink:#ECE8DD;
+  --z-soft:#CFCABD;
+  --z-muted:#A29D91;
+  --z-amber:var(--accent);
+  --z-on-amber:#17120A;
+  --z-bad:#FF8F84;
+  --z-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --z-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --z-star:polygon(50% 0,64.6% 14.6%,85.4% 14.6%,85.4% 35.4%,100% 50%,85.4% 64.6%,85.4% 85.4%,64.6% 85.4%,50% 100%,35.4% 85.4%,14.6% 85.4%,14.6% 64.6%,0 50%,14.6% 35.4%,14.6% 14.6%,35.4% 14.6%);
+  background:var(--z-bg);
+  color:var(--z-ink);
+  font-family:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16px;
+}
+.design-zerbiya.lang-ar{--z-display:"Noto Kufi Arabic","Barlow Condensed",Tahoma,sans-serif;font-family:"Noto Kufi Arabic",Tahoma,system-ui,sans-serif}
+.design-zerbiya ::selection{background:var(--z-amber);color:var(--z-on-amber)}
+.design-zerbiya a{color:var(--z-ink)}
+.design-zerbiya h1,.design-zerbiya h2{font-family:var(--z-display);font-weight:700;text-transform:uppercase;letter-spacing:.02em;line-height:1.02}
+.design-zerbiya.lang-ar h1,.design-zerbiya.lang-ar h2{text-transform:none;letter-spacing:0;line-height:1.4}
+.design-zerbiya .muted,.design-zerbiya .sub{color:var(--z-muted)}
+.design-zerbiya a:focus-visible,.design-zerbiya .btn:focus-visible,.design-zerbiya summary:focus-visible{outline:2px solid var(--z-amber);outline-offset:3px;border-radius:4px}
+
+/* demo notice: calm amber strip, not an alarm */
+.design-zerbiya .demo{background:#18140B;color:#F2D493;border-bottom:1px solid #3A2E14;font-weight:500;font-size:13px;letter-spacing:.01em;padding:8px 16px;line-height:1.4}
+.design-zerbiya .demo:before{content:"";display:inline-block;width:7px;height:7px;margin:0 8px 1px 0;background:var(--z-amber);clip-path:var(--z-star);vertical-align:middle}
+.design-zerbiya.lang-ar .demo:before{margin:0 0 1px 8px}
+
+.design-zerbiya .topbar{background:var(--z-deep);color:var(--z-soft);font-weight:500;font-size:12.5px;letter-spacing:.04em;padding:8px 16px;border-bottom:1px solid var(--z-line)}
+.design-zerbiya.lang-ar .topbar{letter-spacing:0}
+
+/* header: star + wordmark + Arabic name, sticky glass bar */
+.design-zerbiya .head{position:sticky;top:0;z-index:9;background:var(--z-bg);background:rgba(11,12,16,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--z-line)}
+.design-zerbiya .head .brand{display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 16px;color:var(--z-ink);font-family:var(--z-display);font-weight:700;font-size:1.45rem;letter-spacing:.2em;line-height:1}
+.design-zerbiya .brand-star{width:22px;height:22px;flex:0 0 22px;fill:var(--z-amber)}
+.design-zerbiya .brand-star circle{fill:var(--z-bg)}
+.design-zerbiya .brand-n{padding-top:2px}
+.design-zerbiya .brand-n:not(:last-child){padding-inline-end:12px;border-inline-end:1px solid var(--z-line2)}
+.design-zerbiya .brand-ar{font-family:"Noto Kufi Arabic",Tahoma,sans-serif;font-weight:600;font-size:.72em;letter-spacing:0;color:var(--z-muted);line-height:1.5}
+
+/* home hero: big condensed tagline over a faint star lattice */
+.design-zerbiya .wrap{padding:16px}
+.design-zerbiya .tag{position:relative;isolation:isolate;font-size:2.35rem;line-height:.98;letter-spacing:.01em;margin:0 -16px 18px;padding:24px 16px 24px;max-width:none}
+.design-zerbiya .tag span{display:block;max-width:12em}
+.design-zerbiya .tag:before{content:"";position:absolute;inset:0;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cpolygon points='32,10 38.4,16.4 47.6,16.4 47.6,25.6 54,32 47.6,38.4 47.6,47.6 38.4,47.6 32,54 25.6,47.6 16.4,47.6 16.4,38.4 10,32 16.4,25.6 16.4,16.4 25.6,16.4' fill='none' stroke='%23F5B83D' stroke-opacity='.16'/%3E%3C/svg%3E") 0 0/64px 64px;-webkit-mask-image:linear-gradient(100deg,transparent 15%,#000 75%);mask-image:linear-gradient(100deg,transparent 15%,#000 75%)}
+.design-zerbiya.lang-ar .tag:before{-webkit-mask-image:linear-gradient(-100deg,transparent 15%,#000 75%);mask-image:linear-gradient(-100deg,transparent 15%,#000 75%)}
+.design-zerbiya .tag:after{content:"";display:block;width:56px;height:3px;margin-top:18px;background:var(--z-amber)}
+.design-zerbiya.lang-ar .tag{font-size:2rem;line-height:1.45}
+
+/* grid: exactly 2 columns at every width, so 4 products are a clean 2x2 */
+.design-zerbiya .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.design-zerbiya .card{background:var(--z-panel);border:1px solid var(--z-line);border-radius:6px;transition:border-color .2s,transform .2s}
+.design-zerbiya .card .cover,.design-zerbiya .card .ph{aspect-ratio:4/3;object-fit:cover;width:100%}
+.design-zerbiya .card .illus{background:#000}
+.design-zerbiya .card .cover{transition:transform .5s,filter .3s;filter:brightness(.94)}
+.design-zerbiya .card:hover{border-color:#5A4A26}
+.design-zerbiya .card:hover .cover{transform:scale(1.035);filter:brightness(1.06)}
+.design-zerbiya .card-b{padding:12px 12px 4px;gap:4px}
+.design-zerbiya .card h2{font-size:1.2rem;letter-spacing:.05em;line-height:1.05}
+.design-zerbiya .card .price b{font-size:1rem}
+.design-zerbiya .card-b .btn{background:none;color:var(--z-soft);border-radius:0;padding:0;margin-top:auto;min-height:40px;display:flex;align-items:center;font-family:var(--z-mono);font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase;text-align:start}
+.design-zerbiya .card-b .btn:after{content:"\2192";margin-inline-start:8px;color:var(--z-amber);transition:transform .2s}
+.design-zerbiya.lang-ar .card-b .btn{letter-spacing:0;font-family:inherit;font-size:13px}
+.design-zerbiya.lang-ar .card-b .btn:after{content:"\2190"}
+.design-zerbiya .card:hover .card-b .btn:after{transform:translateX(3px)}
+.design-zerbiya.lang-ar .card:hover .card-b .btn:after{transform:translateX(-3px)}
+.design-zerbiya .ph{background:repeating-linear-gradient(45deg,#15171C 0 12px,#1A1D23 12px 24px);color:var(--z-muted)}
+
+/* price: amber, tabular; "dès" in French because cards show the smallest size price */
+.design-zerbiya .price{gap:10px}
+.design-zerbiya .price b{color:var(--z-amber);font-family:var(--z-display);font-weight:700;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.design-zerbiya.lang-ar .price b{font-family:inherit}
+.design-zerbiya.lang-fr .card .price b:before,.design-zerbiya.lang-fr .prod-info>.price b:before{content:"dès ";font-family:"Barlow",sans-serif;font-weight:500;font-size:.62em;letter-spacing:.02em;color:var(--z-muted);text-transform:none}
+.design-zerbiya .price s{color:var(--z-muted)}
+
+/* buttons: amber slab, dark text (contrast ~10:1) */
+.design-zerbiya .btn{background:var(--z-amber);color:var(--z-on-amber);border-radius:4px;min-height:44px;font-weight:600;transition:background-color .15s,transform .15s}
+.design-zerbiya .btn:hover{background:#FFCB63}
+.design-zerbiya .btn.big{font-family:var(--z-display);font-weight:700;font-size:1.3rem;letter-spacing:.08em;text-transform:uppercase;padding:15px 16px;min-height:56px}
+.design-zerbiya.lang-ar .btn.big{letter-spacing:0;font-family:inherit;font-size:1.1rem}
+.design-zerbiya .btn.ghost{background:transparent;color:var(--z-ink);border:1px solid var(--z-line2)}
+.design-zerbiya .btn.ghost:hover{border-color:var(--z-amber)}
+
+/* product page */
+.design-zerbiya .prod{padding-top:12px}
+.design-zerbiya .gallery{gap:8px;border-radius:6px;margin:0 -16px;padding:0 16px;scroll-padding:0 16px;scrollbar-width:none}
+.design-zerbiya .gallery::-webkit-scrollbar{display:none}
+.design-zerbiya .gallery>*{flex:0 0 88%;aspect-ratio:16/10;object-fit:contain;border-radius:6px;background:#050608;border:1px solid var(--z-line)}
+.design-zerbiya .gallery>.illus>img{object-fit:contain}
+.design-zerbiya .gallery>:only-child{flex-basis:100%}
+.design-zerbiya .prod-info{margin-top:22px}
+.design-zerbiya .prod h1{font-size:2.6rem;letter-spacing:.03em;margin-bottom:.2em}
+.design-zerbiya.lang-ar .prod h1{font-size:2rem}
+.design-zerbiya .sub{font-size:1.05rem;color:var(--z-soft);margin-bottom:14px;line-height:1.45}
+.design-zerbiya .prod-info>.price b{font-size:2.1rem}
+
+/* preorder: plain status line, no countdown, no pulse */
+.design-zerbiya .preorder{display:flex;align-items:center;gap:10px;margin:14px 0 4px;padding:10px 12px;border:1px solid var(--z-line2);border-radius:4px;background:var(--z-panel);color:var(--z-soft);font-size:14px;font-weight:500;line-height:1.4}
+.design-zerbiya .preorder:before{content:"";flex:0 0 10px;height:10px;border:2px solid var(--z-amber);border-radius:50%}
+
+.design-zerbiya .bullets{margin:18px 0;border-top:1px solid var(--z-line)}
+.design-zerbiya .bullets li{padding:11px 0 11px 26px;border-bottom:1px solid var(--z-line);color:var(--z-soft);line-height:1.45}
+.design-zerbiya.lang-ar .bullets li{padding:11px 26px 11px 0}
+.design-zerbiya .bullets li:before{content:"";top:17px;left:2px;width:11px;height:11px;background:var(--z-amber);clip-path:var(--z-star)}
+.design-zerbiya.lang-ar .bullets li:before{left:auto;right:2px}
+
+/* order form */
+.design-zerbiya .order{background:var(--z-panel);border:1px solid var(--z-line);border-top:3px solid var(--z-amber);border-radius:6px;padding:18px 16px;margin:22px 0;scroll-margin-top:72px}
+.design-zerbiya .order h2{font-size:1.45rem;letter-spacing:.04em;margin-bottom:14px}
+.design-zerbiya .offers legend,.design-zerbiya .f span{font-family:var(--z-mono);font-size:11.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--z-muted);margin-bottom:8px}
+.design-zerbiya.lang-ar .offers legend,.design-zerbiya.lang-ar .f span{font-family:inherit;font-size:14px;letter-spacing:0;text-transform:none}
+
+/* size picker: label big, price on the right, badge small underneath */
+.design-zerbiya .offer{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"r l p" "r b p";align-items:center;column-gap:14px;row-gap:3px;min-height:64px;padding:12px 14px;margin-bottom:8px;border:1px solid var(--z-line2);border-radius:5px;background:var(--z-bg);transition:border-color .15s,background-color .15s}
+.design-zerbiya .offer:hover{border-color:#5A4A26}
+.design-zerbiya .offer input{grid-area:r;-webkit-appearance:none;appearance:none;margin:0;width:22px;height:22px;border:2px solid var(--z-line2);border-radius:50%;background:transparent;display:grid;place-content:center;cursor:pointer}
+.design-zerbiya .offer input:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--z-amber);transform:scale(0);transition:transform .15s}
+.design-zerbiya .offer input:checked{border-color:var(--z-amber)}
+.design-zerbiya .offer input:checked:before{transform:scale(1)}
+.design-zerbiya .offer input:focus-visible{outline:2px solid var(--z-amber);outline-offset:3px}
+.design-zerbiya .offer .o-l{grid-area:l;font-family:var(--z-display);font-weight:700;font-size:1.3rem;letter-spacing:.04em;line-height:1.1;align-self:end}
+.design-zerbiya .offer .badge{grid-area:b;justify-self:start;align-self:start;background:none;color:var(--z-muted);border:1px solid var(--z-line2);border-radius:3px;padding:1px 6px;font-family:var(--z-mono);font-size:10.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.design-zerbiya.lang-ar .offer .badge{font-family:inherit;font-size:12px;letter-spacing:0}
+.design-zerbiya .offer .o-p{grid-area:p;font-family:var(--z-display);font-weight:700;font-size:1.3rem;font-variant-numeric:tabular-nums;color:var(--z-ink)}
+.design-zerbiya .offer.on{border-color:var(--z-amber);background:#1A1710;background:color-mix(in srgb,var(--z-amber) 7%,var(--z-bg))}
+.design-zerbiya .offer.on .o-p{color:var(--z-amber)}
+.design-zerbiya .offer.on .badge{color:var(--z-soft);border-color:#5A4A26}
+
+.design-zerbiya .f{margin-bottom:12px}
+.design-zerbiya .f span{margin-bottom:6px}
+.design-zerbiya .f input{background:var(--z-bg);color:var(--z-ink);border:1px solid var(--z-line2);border-radius:4px;min-height:48px;padding:12px 14px}
+.design-zerbiya .f input::placeholder{color:#7C776C}
+.design-zerbiya .f input:focus{outline:2px solid var(--z-amber);outline-offset:0;border-color:var(--z-amber)}
+.design-zerbiya .f.bad input{border-color:var(--z-bad)}
+.design-zerbiya .f em,.design-zerbiya .err{color:var(--z-bad)}
+.design-zerbiya .sum{border-top:1px solid var(--z-line);padding-top:14px;margin-top:16px}
+.design-zerbiya .sum span{font-family:var(--z-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--z-muted)}
+.design-zerbiya.lang-ar .sum span{font-family:inherit;font-size:15px;letter-spacing:0}
+.design-zerbiya .sum b{font-family:var(--z-display);font-weight:700;font-size:1.9rem;color:var(--z-amber);font-variant-numeric:tabular-nums}
+.design-zerbiya .order .muted{margin:4px 0 14px}
+.design-zerbiya .order .small{margin:12px 0 0;line-height:1.5}
+
+/* story sections + faq */
+.design-zerbiya .sec{margin:40px 0;gap:16px}
+.design-zerbiya .sec img,.design-zerbiya .sec .illus,.design-zerbiya .sec .ph{border-radius:6px}
+.design-zerbiya .sec .illus,.design-zerbiya .sec>img{border:1px solid var(--z-line);box-shadow:0 24px 60px -28px rgba(245,184,61,.22)}
+.design-zerbiya .sec h2{font-size:1.9rem;letter-spacing:.03em}
+.design-zerbiya .sec p{color:var(--z-soft);font-size:1.05rem;line-height:1.6;margin:0}
+.design-zerbiya .faq{margin-top:36px}
+.design-zerbiya .faq>h2{font-size:1.6rem;margin-bottom:14px}
+.design-zerbiya .faq details{background:none;border:0;border-top:1px solid var(--z-line);border-radius:0;padding:0;margin:0}
+.design-zerbiya .faq details:last-child{border-bottom:1px solid var(--z-line)}
+.design-zerbiya .faq summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 0;font-weight:600}
+.design-zerbiya .faq summary::-webkit-details-marker{display:none}
+.design-zerbiya .faq summary:after{content:"+";flex:0 0 auto;font-family:var(--z-mono);font-size:18px;color:var(--z-amber);transition:transform .2s}
+.design-zerbiya .faq details[open] summary:after{transform:rotate(45deg)}
+.design-zerbiya .faq p{color:var(--z-soft);margin:0 0 16px}
+
+/* demo photo label: solid dark chip, readable on bright mats */
+.design-zerbiya .illus-b{background:rgba(5,6,8,.82);color:#F2EFE7;border:1px solid rgba(255,255,255,.14);border-radius:3px;font-size:11px;font-weight:500;letter-spacing:.02em;padding:2px 7px}
+
+.design-zerbiya .sticky{width:auto;font-family:var(--z-display);box-shadow:0 10px 30px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.4)}
+
+/* thanks + legal */
+.design-zerbiya .recap{background:var(--z-panel);border:1px solid var(--z-line);border-radius:6px}
+.design-zerbiya .recap dt{color:var(--z-muted)}
+.design-zerbiya .thanks h1{font-size:2.4rem}
+.design-zerbiya .prose h2{font-size:1.35rem;letter-spacing:.04em}
+.design-zerbiya .prose p{color:var(--z-soft)}
+
+/* footer */
+.design-zerbiya .foot{background:var(--z-deep);border-top:1px solid var(--z-line);margin-top:48px;padding:28px 16px 32px;color:var(--z-muted)}
+.design-zerbiya .trust{gap:10px 22px;font-family:var(--z-mono);font-weight:500;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--z-soft)}
+.design-zerbiya.lang-ar .trust{font-family:inherit;font-size:14px;letter-spacing:0}
+.design-zerbiya .trust span:before{content:"";display:inline-block;width:7px;height:7px;margin:0 8px 1px 0;background:var(--z-amber);clip-path:var(--z-star);vertical-align:middle}
+.design-zerbiya.lang-ar .trust span:before{margin:0 0 1px 8px}
+.design-zerbiya .foot p a{color:var(--z-soft);display:inline-block;padding:12px 4px}
+
+@media (min-width:600px){
+  .design-zerbiya .tag{font-size:3.4rem}
+  .design-zerbiya .grid{gap:16px}
+  .design-zerbiya .card h2{font-size:1.5rem}
+  .design-zerbiya .card .price b{font-size:1.2rem}
+}
+@media (min-width:760px){
+  .design-zerbiya .wrap{padding:24px}
+  .design-zerbiya .head .brand{padding:10px 24px;max-width:1080px}
+  .design-zerbiya .tag{font-size:4.4rem;margin:0 -24px 30px;padding:56px 24px 44px}
+  .design-zerbiya .grid{gap:20px}
+  .design-zerbiya .card .cover,.design-zerbiya .card .ph{aspect-ratio:16/10}
+  .design-zerbiya .card-b{display:grid;grid-template-columns:1fr auto;align-items:center;padding:16px 18px;gap:4px 16px}
+  .design-zerbiya .card h2{font-size:1.75rem}
+  .design-zerbiya .card .price{grid-column:1}
+  .design-zerbiya .card-b .btn{grid-column:2;grid-row:1/3;margin:0;border:1px solid var(--z-line2);border-radius:4px;padding:0 16px;min-height:44px}
+  .design-zerbiya .card:hover .card-b .btn{border-color:var(--z-amber)}
+  .design-zerbiya .prod-top{grid-template-columns:1.25fr 1fr;gap:40px}
+  .design-zerbiya .gallery{display:grid;grid-template-columns:1fr 1fr;overflow:visible;margin:0;padding:0;position:sticky;top:76px}
+  .design-zerbiya .gallery>*{flex:none}
+  .design-zerbiya .gallery>:first-child{grid-column:1/-1}
+  .design-zerbiya .gallery>:not(:first-child){aspect-ratio:9/4}
+  .design-zerbiya .prod h1{font-size:3.2rem}
+  .design-zerbiya .sec{grid-template-columns:1.3fr 1fr;gap:40px;margin:64px 0}
+  .design-zerbiya .faq{max-width:720px}
+  .design-zerbiya .foot{padding-bottom:36px}
+}
+@media (prefers-reduced-motion:reduce){
+  .design-zerbiya .card,.design-zerbiya .card .cover,.design-zerbiya .card-b .btn:after,.design-zerbiya .btn,.design-zerbiya .offer,.design-zerbiya .offer input:before,.design-zerbiya .faq summary:after{transition:none}
+  .design-zerbiya .card:hover .cover{transform:none}
+}

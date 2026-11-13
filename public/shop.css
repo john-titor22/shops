@@ -77,6 +77,7 @@ h1,h2{line-height:1.25;margin:0 0 .5em}
 .faq p{margin:8px 0 0}
 
 .sticky{position:fixed;left:12px;right:12px;bottom:12px;width:auto;z-index:10;box-shadow:0 4px 18px rgba(0,0,0,.25);transition:transform .2s,opacity .2s}
+.sticky.btn.big{width:auto} /* left+right define the width; width:100% overflowed */
 .sticky.off{transform:translateY(140%);opacity:0;pointer-events:none}
 .has-sticky .foot{padding-bottom:90px}
 

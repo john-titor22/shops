@@ -22,7 +22,12 @@
   function sync() {
     for (var i = 0; i < radios.length; i++) {
       radios[i].parentNode.classList.toggle('on', radios[i].checked);
-      if (radios[i].checked) total.textContent = fmt(+radios[i].getAttribute('data-price') + fee);
+      if (radios[i].checked) {
+        total.textContent = fmt(+radios[i].getAttribute('data-price') + fee);
+        // keep the floating button in step with the chosen offer / size
+        var st = document.querySelector('.sticky[data-label]');
+        if (st) st.textContent = st.getAttribute('data-label') + ' · ' + total.textContent;
+      }
     }
   }
   for (var i = 0; i < radios.length; i++) radios[i].addEventListener('change', sync);
