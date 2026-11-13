@@ -71,6 +71,20 @@ try {
   r = await get('/admin/stats', { headers: { Authorization: AUTH } });
   t = await r.text();
   check('stats: spend, cost per order + per delivered', />60 DH</.test(t) && (t.match(/>120 DH</g) || []).length === 2 && />199 DH</.test(t));
+  // reviewer findings
+  let blocked = 0;
+  for (let i = 0; i < 6; i++) {
+    r = await post('/darna/order', { product: 'organisateur-epices', offer: '0', name: 'Spam', phone: '0700000001', city: 'Rabat', address: 'xxx' }, { headers: { 'X-Forwarded-For': `9.9.9.${i}`, 'CF-Connecting-IP': `8.8.8.${i}` } });
+    if (r.status === 422) blocked++;
+  }
+  check('forged IP headers do not bypass the order limit', blocked >= 2, `blocked=${blocked}`);
+  r = await post('/darna/order', { product: 'hachoir-sans-fil', offer: '0', name: '=HYPERLINK("http://x","clic")', phone: '0711111111', city: 'Fès', address: 'Rue 2' });
+  const csvId = /\/admin\/orders\/(\d+)\/status/.exec(await (await get('/admin?q=0711111111', { headers: { Authorization: AUTH } })).text())[1];
+  await post(`/admin/orders/${csvId}/status`, { to: 'confirmed', back: '/admin' }, { headers: { Authorization: AUTH } });
+  t = await (await get('/admin/export.csv?status=confirmed', { headers: { Authorization: AUTH } })).text();
+  check('csv neutralises formulas', /"'=HYPERLINK/.test(t) && !/;=HYPERLINK/.test(t));
+  r = await get('/admin', { headers: { Authorization: AUTH } });
+  check('admin not frameable', r.headers.get('x-frame-options') === 'DENY');
   r = await get('/darna/img/..%2F..%2Fserver.js');
   check('no path traversal', r.status === 404);
 } finally {

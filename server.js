@@ -16,9 +16,16 @@ const STORES_DIR = process.env.STORES_DIR || path.join(ROOT, 'stores');
 
 const db = openDb(DATA_DIR);
 let { stores, byDomain } = loadStores(STORES_DIR);
-process.on('SIGHUP', () => ({ stores, byDomain } = loadStores(STORES_DIR)));
+process.on('SIGHUP', () => {
+  try {
+    ({ stores, byDomain } = loadStores(STORES_DIR));
+  } catch (e) {
+    console.error('[stores] reload failed, keeping old config:', e.message);
+  }
+});
 
-const orderLimit = limiter(5, 10 * 60e3);
+const ipLimit = limiter(20, 10 * 60e3);
+const phoneLimit = limiter(4, 10 * 60e3);
 const MIME = { '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.avif': 'image/avif', '.gif': 'image/gif', '.mp4': 'video/mp4' };
 
 function serveFile(res, dir, name, maxAge = 3600) {
@@ -26,7 +33,7 @@ function serveFile(res, dir, name, maxAge = 3600) {
   const type = MIME[path.extname(file).toLowerCase()];
   if (!type || !file.startsWith(dir) || !fs.existsSync(file) || !fs.statSync(file).isFile()) return false;
   res.writeHead(200, { 'Content-Type': type, 'Cache-Control': `public, max-age=${maxAge}`, 'X-Content-Type-Options': 'nosniff' });
-  fs.createReadStream(file).pipe(res);
+  fs.createReadStream(file).on('error', () => res.destroy()).pipe(res);
   return true;
 }
 
@@ -45,7 +52,7 @@ async function notify(s, o) {
   if (!hook) return;
   const content = `🛒 **${s.name}** · ${o.product_title} × ${o.qty} · ${money(o.total, 'fr')}\n${o.name} · ${o.phone} · ${o.city}${o.dup ? ' · doublon ?' : ''}\nRéf ${o.ref}`;
   try {
-    await fetch(hook, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ content }), signal: AbortSignal.timeout(5000) });
+    await fetch(hook, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ content, allowed_mentions: { parse: [] } }), signal: AbortSignal.timeout(5000) });
   } catch (e) {
     console.error('[notify]', e.message);
   }
@@ -69,7 +76,7 @@ async function placeOrder(req, res, s, base) {
   if (city.length < 2) err.city = t.errCity;
   if (address.length < 3) err.address = t.errAddress;
   if (!offer) err._ = t.errOffer;
-  if (!Object.keys(err).length && !orderLimit(clientIp(req))) err._ = t.errRate;
+  if (!Object.keys(err).length && (!ipLimit(clientIp(req)) || !phoneLimit(phone))) err._ = t.errRate;
   if (Object.keys(err).length) return send(res, 422, V.product(s, base, p, err, f));
 
   const ts = now();
@@ -125,7 +132,7 @@ async function handle(req, res) {
   if (rest === '/') return send(res, 200, V.home(s, base));
   if ((m = /^\/p\/([a-z0-9-]+)\/?$/.exec(rest)) && s.bySlug.has(m[1])) {
     const prod = s.bySlug.get(m[1]);
-    if (!isBot(req.headers['user-agent'])) countView.run(day(), s.slug, prod.slug);
+    if (req.method === 'GET' && !isBot(req.headers['user-agent'])) countView.run(day(), s.slug, prod.slug);
     const src = url.searchParams.get('utm_source') || (url.searchParams.has('fbclid') ? 'facebook' : url.searchParams.has('ttclid') ? 'tiktok' : '');
     const camp = url.searchParams.get('utm_campaign');
     return send(res, 200, V.product(s, base, prod, {}, { source: [src, camp].filter(Boolean).join(' / ') }));
