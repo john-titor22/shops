@@ -63,7 +63,7 @@ h1,h2{line-height:1.25;margin:0 0 .5em}
 .lang-ar input[dir=ltr]{text-align:right}
 .sum{display:flex;justify-content:space-between;align-items:center;font-size:1.15em;margin:12px 0 4px}
 .sum b{font-size:1.3em;color:var(--primary)}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 
 .sec{display:grid;gap:12px;margin:28px 0;align-items:center}
 .sec img,.sec .ph{border-radius:10px}
