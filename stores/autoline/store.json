@@ -6,10 +6,25 @@
   "tagline": "Accessoires auto simples et solides",
   "domains": [],
   "whatsapp": "",
-  "theme": { "primary": "#1F3A93", "accent": "#F2B33D", "bg": "#F7F8FA", "ink": "#111827" },
-  "delivery": { "fee": 0, "days": "24 à 72 h" },
-  "pixels": { "meta": "", "tiktok": "" },
-  "legal": { "company": "", "ice": "", "email": "" },
+  "theme": {
+    "primary": "#C2410C",
+    "accent": "#F2B33D",
+    "bg": "#FFFFFF",
+    "ink": "#0B0B0B"
+  },
+  "delivery": {
+    "fee": 0,
+    "days": "24 à 72 h"
+  },
+  "pixels": {
+    "meta": "",
+    "tiktok": ""
+  },
+  "legal": {
+    "company": "",
+    "ice": "",
+    "email": ""
+  },
   "products": [
     {
       "slug": "support-magnetique",
@@ -19,8 +34,16 @@
       "price": 149,
       "compareAt": null,
       "offers": [
-        { "qty": 1, "price": 149 },
-        { "qty": 2, "price": 249, "label": "2 pièces (voiture + 2e voiture)", "badge": "-49 DH" }
+        {
+          "qty": 1,
+          "price": 149
+        },
+        {
+          "qty": 2,
+          "price": 249,
+          "label": "2 pièces (voiture + 2e voiture)",
+          "badge": "-49 DH"
+        }
       ],
       "bullets": [
         "Se fixe sur la grille d’aération, sans outil",
@@ -28,13 +51,27 @@
         "Compatible avec tous les téléphones (plaque fournie)"
       ],
       "sections": [
-        { "title": "Une main suffit", "text": "Approchez le téléphone : il tient. Tirez : il se détache. Pas de pince à ouvrir.", "image": "" }
+        {
+          "title": "Une main suffit",
+          "text": "Approchez le téléphone : il tient. Tirez : il se détache. Pas de pince à ouvrir.",
+          "image": ""
+        }
       ],
       "faq": [
-        { "q": "Comment je paie ?", "a": "En espèces, au livreur, quand vous recevez le colis." },
-        { "q": "Ça tient sur les routes abîmées ?", "a": "Oui, l’aimant est prévu pour les secousses." },
-        { "q": "Et si le produit est défectueux ?", "a": "Contactez-nous sous 48 h, nous l’échangeons." }
+        {
+          "q": "Comment je paie ?",
+          "a": "En espèces, au livreur, quand vous recevez le colis."
+        },
+        {
+          "q": "Ça tient sur les routes abîmées ?",
+          "a": "Oui, l’aimant est prévu pour les secousses."
+        },
+        {
+          "q": "Et si le produit est défectueux ?",
+          "a": "Contactez-nous sous 48 h, nous l’échangeons."
+        }
       ]
     }
-  ]
+  ],
+  "design": "mono"
 }

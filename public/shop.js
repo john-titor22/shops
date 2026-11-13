@@ -34,9 +34,17 @@
     started = true;
     track('InitiateCheckout', 'InitiateCheckout', { content_ids: [form.product.value], currency: 'MAD' });
   });
+  // iOS Safari restores the page from back-forward cache with the button still disabled
+  window.addEventListener('pageshow', function (e) {
+    if (!e.persisted) return;
+    var b = form.querySelector('button[type=submit]');
+    b.disabled = false;
+    if (b.getAttribute('data-label')) b.textContent = b.getAttribute('data-label');
+  });
   form.addEventListener('submit', function () {
     var b = form.querySelector('button[type=submit]');
     // disable after the browser has captured the form data
+    b.setAttribute('data-label', b.textContent);
     setTimeout(function () { b.disabled = true; b.textContent = b.getAttribute('data-sending'); }, 0);
   });
 

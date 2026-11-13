@@ -1,0 +1,151 @@
+/* Mono: editorial minimal. Hairline rules, square corners, no shadows, numbered parts,
+   big serif display, small mono labels. Black and white plus the store's primary as the one accent. */
+.design-mono{
+  --m-ink:#0B0B0B;
+  --m-rule:#D9D9D6;
+  --m-soft:#F3F3F1;
+  --m-muted:#5A5A57;
+  --m-display:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --m-label:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--m-ink);
+  background:var(--bg);
+  counter-reset:card;
+}
+.design-mono.lang-ar{--m-display:"Amiri",serif;--m-label:"IBM Plex Sans Arabic",sans-serif;font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif}
+.design-mono h1,.design-mono h2,.design-mono .brand{font-family:var(--m-display);font-weight:400;letter-spacing:-.01em}
+.design-mono.lang-ar h1,.design-mono.lang-ar h2,.design-mono.lang-ar .brand{font-weight:700;letter-spacing:0}
+.design-mono a{color:var(--m-ink)}
+.design-mono .muted,.design-mono .sub{color:var(--m-muted)}
+.design-mono .wrap{padding:20px}
+
+/* small labels: mono, uppercase in Latin, plain in Arabic (letter-spacing breaks joining) */
+.design-mono .topbar,.design-mono .offers legend,.design-mono .f span,.design-mono .order h2,.design-mono .faq>h2,.design-mono .trust,.design-mono .recap dt,.design-mono .card-b .btn{font-family:var(--m-label);font-size:.74rem;font-weight:500;letter-spacing:.09em;text-transform:uppercase}
+.design-mono.lang-ar .topbar,.design-mono.lang-ar .offers legend,.design-mono.lang-ar .f span,.design-mono.lang-ar .order h2,.design-mono.lang-ar .faq>h2,.design-mono.lang-ar .trust,.design-mono.lang-ar .recap dt,.design-mono.lang-ar .card-b .btn{font-size:.9rem;letter-spacing:0;font-weight:600}
+
+/* topbar + header: one thin line, then the masthead */
+.design-mono .topbar{background:#fff;color:var(--m-ink);border-bottom:1px solid var(--m-ink);padding:9px 16px}
+.design-mono .head{background:#fff;border-bottom:1px solid var(--m-rule)}
+.design-mono .head .brand{padding:18px 20px 16px;font-size:2.1em;line-height:1;color:var(--m-ink)}
+.design-mono .head .brand:after{content:"";display:inline-block;width:.22em;height:.22em;background:var(--primary);margin:0 .08em;border-radius:50%}
+
+.design-mono .tag{font-size:2.5em;line-height:1.04;margin:22px 0 30px;max-width:13em}
+.design-mono.lang-ar .tag{line-height:1.35}
+
+/* grid: one big column on phones, captions as a ruled row */
+.design-mono .grid{grid-template-columns:1fr;gap:34px}
+.design-mono .card{background:none;border:0;border-radius:0;counter-increment:card}
+.design-mono .card .cover,.design-mono .card .ph{aspect-ratio:4/3}
+.design-mono .card-b{padding:12px 0 0;border-top:1px solid var(--m-ink);margin-top:12px;display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:4px 16px}
+.design-mono .card-b:before{content:counter(card,decimal-leading-zero);font-family:"IBM Plex Mono",monospace;font-size:.74rem;color:var(--m-muted);grid-column:1/-1}
+.design-mono .card h2{font-size:1.5em;line-height:1.15}
+.design-mono .card .price b{font-size:1.05em}
+.design-mono .card-b .btn{grid-column:1/-1;justify-self:start;background:none;color:var(--m-ink);padding:12px 0;border-radius:0;margin:0;min-height:44px;border-bottom:1px solid var(--m-ink);padding-bottom:4px}
+.design-mono .card-b .btn:after{content:" \2192"}
+.design-mono.lang-ar .card-b .btn:after{content:" \2190"}
+.design-mono .card:hover .card-b .btn{color:var(--primary);border-color:var(--primary)}
+.design-mono .ph{background:var(--m-soft);color:var(--m-muted);font-family:var(--m-display);font-size:1.4em;font-weight:400;border-radius:0}
+
+/* price: ink, tabular, the compare price small */
+.design-mono .price{gap:12px}
+.design-mono .price b{color:var(--m-ink);font-family:"IBM Plex Sans",sans-serif;font-weight:500;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.design-mono.lang-ar .price b{font-family:"IBM Plex Sans Arabic",sans-serif}
+.design-mono .price s{color:var(--m-muted);font-size:.9em}
+
+/* buttons: black slabs, accent on hover */
+.design-mono .btn{background:var(--m-ink);color:#fff;border-radius:0;font-weight:500;min-height:44px;transition:background-color .15s}
+.design-mono .btn:hover{background:var(--primary)}
+.design-mono .btn:focus-visible,.design-mono a:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+.design-mono .btn.big{font-size:1.05em;padding:18px;letter-spacing:.02em}
+.design-mono .btn.ghost{background:none;color:var(--m-ink);border:1px solid var(--m-ink)}
+.design-mono .btn.ghost:hover{background:var(--m-ink);color:#fff}
+
+/* product page */
+.design-mono .gallery,.design-mono .gallery>*{border-radius:0}
+.design-mono .gallery>*{aspect-ratio:4/5}
+.design-mono .prod-info{margin-top:22px}
+.design-mono .prod h1{font-size:2.6em;line-height:1.02;margin-bottom:.3em}
+.design-mono.lang-ar .prod h1{line-height:1.3}
+.design-mono .sub{font-size:1.08em;margin-bottom:18px}
+.design-mono .prod-info>.price{border-top:1px solid var(--m-ink);border-bottom:1px solid var(--m-rule);padding:12px 0}
+.design-mono .prod-info>.price b{font-size:1.8em}
+.design-mono .bullets{counter-reset:b;margin:0}
+.design-mono .bullets li{counter-increment:b;padding:13px 0 13px 40px;border-bottom:1px solid var(--m-rule)}
+.design-mono.lang-ar .bullets li{padding:13px 40px 13px 0}
+.design-mono .bullets li:before{content:counter(b,decimal-leading-zero);font-family:"IBM Plex Mono",monospace;font-size:.75rem;font-weight:500;color:var(--primary);top:17px;left:0}
+.design-mono.lang-ar .bullets li:before{left:auto;right:0}
+
+/* order form: no box, ruled ledger */
+.design-mono .order{background:none;border:0;border-top:2px solid var(--m-ink);border-radius:0;padding:18px 0 0;margin:30px 0 10px}
+.design-mono .order h2{margin-bottom:18px}
+.design-mono .offers legend{color:var(--m-muted);margin-bottom:8px}
+.design-mono .offer{border:0;border-bottom:1px solid var(--m-rule);border-radius:0;margin:0;padding:14px 4px;min-height:56px;gap:14px}
+.design-mono .offers .offer:first-of-type{border-top:1px solid var(--m-rule)}
+.design-mono .offer input{accent-color:var(--m-ink)}
+.design-mono .offer.on{background:var(--m-soft)}
+.design-mono .offer .o-l{font-weight:500}
+.design-mono .offer .o-p{font-weight:600;font-variant-numeric:tabular-nums}
+.design-mono .offer .badge{background:none;color:var(--primary);border:1px solid var(--primary);border-radius:0;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:.72rem;padding:2px 6px}
+.design-mono.lang-ar .offer .badge{font-family:"IBM Plex Sans Arabic",sans-serif;font-size:.8rem}
+.design-mono .offers{margin-bottom:22px}
+.design-mono .f{margin-bottom:16px}
+.design-mono .f span{color:var(--m-muted);margin-bottom:6px}
+.design-mono .f input{border:1px solid #8A8A86;border-radius:0;min-height:50px;padding:12px 14px}
+.design-mono .f input:focus{outline:2px solid var(--m-ink);outline-offset:0;border-color:var(--m-ink)}
+.design-mono .sum{border-top:1px solid var(--m-ink);padding-top:14px;margin-top:20px;font-size:1em}
+.design-mono .sum b{color:var(--m-ink);font-family:var(--m-display);font-weight:400;font-size:2em}
+.design-mono.lang-ar .sum b{font-weight:700;font-size:1.6em}
+
+/* numbered story sections */
+.design-mono .prod{counter-reset:sec}
+.design-mono .sec{counter-increment:sec;border-top:1px solid var(--m-ink);padding-top:18px;margin:44px 0;gap:18px}
+.design-mono .sec img,.design-mono .sec .ph{border-radius:0;aspect-ratio:3/2}
+.design-mono .sec h2{font-size:2em;line-height:1.08}
+.design-mono .sec h2:before{content:counter(sec,decimal-leading-zero);display:block;font-family:"IBM Plex Mono",monospace;font-size:.75rem;color:var(--primary);margin-bottom:10px;letter-spacing:.08em}
+.design-mono .sec p{margin:0;font-size:1.05em;color:#2B2B29;max-width:34em}
+.design-mono .faq{margin-top:48px;border-top:1px solid var(--m-ink);padding-top:16px}
+.design-mono .faq details{background:none;border:0;border-bottom:1px solid var(--m-rule);border-radius:0;padding:0;margin:0}
+.design-mono .faq summary{list-style:none;font-weight:500;padding:16px 0;min-height:52px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.design-mono .faq summary::-webkit-details-marker{display:none}
+.design-mono .faq summary:after{content:"+";font-family:"IBM Plex Mono",monospace;font-weight:400;font-size:1.2em;transition:transform .2s;flex:none}
+.design-mono .faq details[open] summary:after{transform:rotate(45deg)}
+.design-mono .faq p{margin:0 0 16px;color:#2B2B29;max-width:34em}
+
+/* sticky, thanks, legal */
+.design-mono .sticky{border-radius:0;box-shadow:none;outline:1px solid #fff;left:0;right:0;bottom:0;padding:19px}
+.design-mono.has-sticky .foot{padding-bottom:84px}
+.design-mono .thanks{text-align:start}
+.design-mono .thanks h1{font-size:2.6em;line-height:1.05}
+.design-mono .recap{background:none;border:0;border-top:1px solid var(--m-ink);border-bottom:1px solid var(--m-ink);border-radius:0;padding:14px 0;gap:10px 18px}
+.design-mono .recap dt{color:var(--m-muted);align-self:center}
+.design-mono .recap dd{font-weight:500}
+.design-mono .prose h2{font-size:1.6em}
+
+/* footer: colophon */
+.design-mono .foot{border-top:1px solid var(--m-ink);margin:56px 20px 0;padding:22px 0 30px;text-align:start}
+.design-mono .trust{justify-content:flex-start;gap:6px 0;color:var(--m-ink)}
+.design-mono .trust span:not(:last-child):after{content:"/";margin:0 12px;color:var(--m-rule)}
+.design-mono .foot p{color:var(--m-muted)}
+
+@media (min-width:760px){
+  .design-mono .wrap{padding:28px}
+  .design-mono .head .brand{padding:24px 28px 20px;font-size:2.6em}
+  .design-mono .topbar{text-align:start;padding:9px 28px}
+  .design-mono .tag{font-size:4.2em;margin:36px 0 52px}
+  .design-mono .grid{grid-template-columns:repeat(2,1fr);gap:56px 32px}
+  .design-mono .prod-top{grid-template-columns:1.25fr 1fr;gap:56px}
+  .design-mono .prod-info{position:sticky;top:20px}
+  .design-mono .prod h1{font-size:3.4em}
+  .design-mono .sec{grid-template-columns:1fr 1fr;gap:56px;margin:72px 0}
+  .design-mono .sec>div{order:-1}
+  .design-mono .sec h2{font-size:2.6em}
+  .design-mono .foot{margin:72px 28px 0;display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 24px}
+  .design-mono .trust,.design-mono .foot .btn{margin-bottom:0}
+  .design-mono .foot p{grid-column:1/-1;margin:8px 0 0}
+}
+@media (min-width:1140px){
+  .design-mono .foot{max-width:1024px;margin:72px auto 0}
+}
+@media (prefers-reduced-motion:reduce){
+  .design-mono .btn,.design-mono .faq summary:after{transition:none}
+}

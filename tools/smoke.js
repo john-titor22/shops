@@ -85,6 +85,8 @@ try {
   check('csv neutralises formulas', /"'=HYPERLINK/.test(t) && !/;=HYPERLINK/.test(t));
   r = await get('/admin', { headers: { Authorization: AUTH } });
   check('admin not frameable', r.headers.get('x-frame-options') === 'DENY');
+  r = await post('/darna/order', { product: 'hachoir-sans-fil', offer: '99', name: 'Ali', phone: '0722222222', city: 'Rabat', address: 'Rue 3' });
+  check('tampered offer index -> form error, not crash', r.status === 422);
   r = await get('/darna/img/..%2F..%2Fserver.js');
   check('no path traversal', r.status === 404);
 } finally {
