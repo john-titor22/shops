@@ -99,7 +99,7 @@ async function handle(req, res) {
     return send(res, 400, 'Bad request', 'text/plain');
   }
   if (p === '/healthz') return send(res, 200, 'ok', 'text/plain');
-  if (p.startsWith('/assets/')) return serveFile(res, path.join(ROOT, 'public'), p.slice(8), 300) || send(res, 404, 'Not found', 'text/plain');
+  if (p.startsWith('/assets/')) return (p.startsWith('/assets/themes/') ? serveFile(res, path.join(ROOT, 'public', 'themes'), p.slice(15), 300) : serveFile(res, path.join(ROOT, 'public'), p.slice(8), 300)) || send(res, 404, 'Not found', 'text/plain');
   if (p === '/admin' || p.startsWith('/admin/')) return handleAdmin(req, res, url, { db, stores });
   if (p === '/robots.txt') return send(res, 200, 'User-agent: *\nDisallow: /admin\n', 'text/plain');
 
