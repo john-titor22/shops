@@ -1,0 +1,12 @@
+{
+  "name": "shops",
+  "private": true,
+  "type": "module",
+  "description": "Multi-store cash-on-delivery engine (one codebase, many stores)",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tools/smoke.js"
+  }
+}

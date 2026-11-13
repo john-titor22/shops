@@ -1,0 +1,12 @@
+services:
+  shops:
+    build: .
+    container_name: shops
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "127.0.0.1:4340:8080"
+    volumes:
+      - ./data:/data
+      # stores are mounted so a store.json edit only needs `docker compose restart`
+      - ./stores:/app/stores:ro
