@@ -1,0 +1,23 @@
+Illustration photos for the demo store only (not the actual product).
+Source: Unsplash (https://unsplash.com), free Unsplash License - https://unsplash.com/license
+Real products will use supplier photos.
+
+support-1.jpg
+  https://unsplash.com/photos/C6lzeXzv1ak
+  Photographer: Phil Hearing
+  License: Unsplash License
+
+support-2.jpg
+  https://unsplash.com/photos/kqCIoH1-ves
+  Photographer: Duc Van
+  License: Unsplash License
+
+support-3.jpg
+  https://unsplash.com/photos/7x5V13744KM
+  Photographer: Isaac Mehegan
+  License: Unsplash License
+
+support-section-1.jpg
+  https://unsplash.com/photos/S29vUVfh7Wc
+  Photographer: Emely
+  License: Unsplash License

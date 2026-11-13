@@ -30,7 +30,11 @@
       "slug": "hachoir-sans-fil",
       "title": "هاشوار كهربائي بلا خيط",
       "subtitle": "قطع البصلة، الثومة والمعدنوس فثواني، بلا دموع وبلا تعب",
-      "images": [],
+      "images": [
+        "hachoir-1.jpg",
+        "hachoir-2.jpg",
+        "hachoir-3.jpg"
+      ],
       "price": 199,
       "compareAt": null,
       "offers": [
@@ -54,12 +58,12 @@
         {
           "title": "كوزينة أسرع كل نهار",
           "text": "عوض ما تبقى تقطع بالموس، حط البصلة ولا الطماطم وضغط. الماكلة كتوجد فوقت قصير.",
-          "image": ""
+          "image": "hachoir-section-1.jpg"
         },
         {
           "title": "ساهل فالتنقية",
           "text": "الكاس والشفرات كيتفكو، كتغسلهم بالماء والصابون ويرجعو بحال الجداد.",
-          "image": ""
+          "image": "hachoir-section-2.jpg"
         }
       ],
       "faq": [
@@ -81,7 +85,11 @@
       "slug": "organisateur-epices",
       "title": "منظم العطرية الدوار",
       "subtitle": "20 قنينة فبلاصة وحدة، كلشي باين وقريب ليك",
-      "images": [],
+      "images": [
+        "epices-1.jpg",
+        "epices-2.jpg",
+        "epices-3.jpg"
+      ],
       "price": 249,
       "compareAt": null,
       "offers": [

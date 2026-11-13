@@ -67,6 +67,11 @@ h1,h2{line-height:1.25;margin:0 0 .5em}
 
 .sec{display:grid;gap:12px;margin:28px 0;align-items:center}
 .sec img,.sec .ph{border-radius:10px}
+.illus{position:relative;margin:0;overflow:hidden;min-width:0}
+.illus>img{width:100%}
+.gallery>.illus>img{height:100%;object-fit:cover}
+.illus-b{position:absolute;bottom:8px;left:8px;max-width:calc(100% - 16px);background:rgba(0,0,0,.6);color:#fff;font-size:11px;font-weight:600;line-height:1.4;padding:2px 8px;border-radius:99px;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lang-ar .illus-b{left:auto;right:8px}
 .faq details{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:8px;padding:12px 14px;margin-bottom:8px}
 .faq summary{font-weight:700;cursor:pointer}
 .faq p{margin:8px 0 0}
@@ -90,6 +95,7 @@ h1,h2{line-height:1.25;margin:0 0 .5em}
   .prod-info{margin-top:0}
   .sec{grid-template-columns:1fr 1fr;gap:28px}
   .sticky{display:none}
+  .design-souk .sec:nth-of-type(even)>.illus{order:2}
   .has-sticky .foot{padding-bottom:28px}
 }
 @media (prefers-reduced-motion:reduce){.sticky{transition:none}}

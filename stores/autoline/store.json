@@ -30,7 +30,11 @@
       "slug": "support-magnetique",
       "title": "Support téléphone magnétique",
       "subtitle": "Le GPS sous les yeux, les mains sur le volant",
-      "images": [],
+      "images": [
+        "support-1.jpg",
+        "support-2.jpg",
+        "support-3.jpg"
+      ],
       "price": 149,
       "compareAt": null,
       "offers": [
@@ -54,7 +58,7 @@
         {
           "title": "Une main suffit",
           "text": "Approchez le téléphone : il tient. Tirez : il se détache. Pas de pince à ouvrir.",
-          "image": ""
+          "image": "support-section-1.jpg"
         }
       ],
       "faq": [

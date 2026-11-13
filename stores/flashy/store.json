@@ -30,7 +30,11 @@
       "slug": "lampe-led-capteur",
       "title": "ضو LED بالحساس بلا خيط",
       "subtitle": "كيشعل بوحدو ملي كتدوز، ويطفى ملي كتمشي",
-      "images": [],
+      "images": [
+        "lampe-1.jpg",
+        "lampe-2.jpg",
+        "lampe-3.jpg"
+      ],
       "price": 179,
       "compareAt": null,
       "offers": [
@@ -53,12 +57,12 @@
         {
           "title": "بلا بريز، بلا خيوط",
           "text": "لصقو فين ما بغيتي فدقيقة. الحساس كيعرف الحركة ف3 متر.",
-          "image": ""
+          "image": "lampe-section-1.jpg"
         },
         {
           "title": "مزيان للدراري والليل",
           "text": "ما بقاش تقلب على البوطون فالظلام: غير دوز والضو كيشعل.",
-          "image": ""
+          "image": "lampe-section-2.jpg"
         }
       ],
       "faq": [
@@ -76,7 +80,10 @@
       "slug": "trepied-telephone",
       "title": "ترايبود التيليفون مع الريموت",
       "subtitle": "صور راسك ولا صور الفيديوهات ديالك بلا ما تحتاج شي حد",
-      "images": [],
+      "images": [
+        "trepied-1.jpg",
+        "trepied-2.jpg"
+      ],
       "price": 159,
       "compareAt": null,
       "offers": [

@@ -1,0 +1,38 @@
+Illustration photos for the demo store only (not the actual product).
+Source: Unsplash (https://unsplash.com), free Unsplash License - https://unsplash.com/license
+Real products will use supplier photos.
+
+lampe-1.jpg
+  https://unsplash.com/photos/sdKxCGrRb1s
+  Photographer: Caroline Badran
+  License: Unsplash License
+
+lampe-2.jpg
+  https://unsplash.com/photos/UBoDgr8Y0YA
+  Photographer: Caroline Badran
+  License: Unsplash License
+
+lampe-3.jpg
+  https://unsplash.com/photos/3BlBrl4bcsE
+  Photographer: cubicroot XYZ
+  License: Unsplash License
+
+lampe-section-1.jpg
+  https://unsplash.com/photos/E55iJtoy-zU
+  Photographer: Rafay Ansari
+  License: Unsplash License
+
+lampe-section-2.jpg
+  https://unsplash.com/photos/CuyMzXKKJEc
+  Photographer: Ashwini Chaudhary (Monty)
+  License: Unsplash License
+
+trepied-1.jpg
+  https://unsplash.com/photos/9mhXJWEdQ44
+  Photographer: Aconitum
+  License: Unsplash License
+
+trepied-2.jpg
+  https://unsplash.com/photos/he-Vl5s-D5o
+  Photographer: M Sohaib
+  License: Unsplash License

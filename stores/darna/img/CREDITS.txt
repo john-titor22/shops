@@ -1,0 +1,43 @@
+Illustration photos for the demo store only (not the actual product).
+Source: Unsplash (https://unsplash.com), free Unsplash License - https://unsplash.com/license
+Real products will use supplier photos.
+
+hachoir-1.jpg
+  https://unsplash.com/photos/PrVQwgY7uwQ
+  Photographer: Annie Spratt
+  License: Unsplash License
+
+hachoir-2.jpg
+  https://unsplash.com/photos/wAoExtOVzXg
+  Photographer: Meagan Stone
+  License: Unsplash License
+
+hachoir-3.jpg
+  https://unsplash.com/photos/fo1Pa_mqbfo
+  Photographer: Benjamin Jauregui
+  License: Unsplash License
+
+hachoir-section-1.jpg
+  https://unsplash.com/photos/hneG0Illco4
+  Photographer: Becca Tapert
+  License: Unsplash License
+
+hachoir-section-2.jpg
+  https://unsplash.com/photos/0WSkWmkCXTk
+  Photographer: Razieh Bakhtom
+  License: Unsplash License
+
+epices-1.jpg
+  https://unsplash.com/photos/PDBnKupmi7E
+  Photographer: Zoshua Colah
+  License: Unsplash License
+
+epices-2.jpg
+  https://unsplash.com/photos/1I9bMlIAIBM
+  Photographer: Heather McKean
+  License: Unsplash License
+
+epices-3.jpg
+  https://unsplash.com/photos/HklR4CO60R4
+  Photographer: Yosuke Ota
+  License: Unsplash License
