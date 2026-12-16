@@ -6,8 +6,8 @@ Built for the Moroccan COD model: no online payment, the customer pays the couri
 
 ## What's in it
 - **Storefronts**: one-product landing pages, Arabic (RTL) or French, four themes (`mono`, `souk`, `pop`, `zerbiya`) so stores don't look alike.
-- **Order form**: name, phone, city; Moroccan phone numbers validated and normalised; duplicate orders caught.
-- **Admin** (`/admin`, basic auth): every store's orders in one list, filters by store and status, a "to do" queue (new + no answer), and only the next steps that make sense from each status.
+- **Order form**: name, phone, city; Moroccan phone numbers normalised; a repeat order (same phone, same product, within 24 h) is flagged.
+- **Admin** (`/admin`, basic auth): every store's orders in one list, filters by store and status, a "to do" queue (new + no answer), only the next steps that make sense from each status, a one-tap WhatsApp confirmation message, and a CSV export for the courier.
 - **Storage**: one SQLite file (`node:sqlite`, no native build), no framework, no build step.
 - **Config is checked at start**: a bad `store.json` (slug, language, products) stops the server with a clear message instead of a broken page.
 
